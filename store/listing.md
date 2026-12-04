@@ -46,8 +46,8 @@ Phát hành lần đầu.
 9. Cắt, tăng tốc, nối video và xuất GIF
 10. Tiếng Việt và tiếng Anh, không quảng cáo, không thu thập dữ liệu
 
-**Từ khoá tìm kiếm** (tối đa 7):
-chụp màn hình, screenshot, quay màn hình, OCR, excel, evidence, chú thích ảnh
+**Từ khoá tìm kiếm** (tối đa 7; không dùng tên sản phẩm của hãng khác như Excel – Store từ chối, chính sách 10.1.3):
+chụp màn hình, screenshot, quay màn hình, OCR, evidence, chú thích ảnh, sửa video
 
 **Yêu cầu hệ thống**: Windows 10 phiên bản 2004 trở lên / Windows 11, x64. Microsoft Excel (tuỳ chọn, cho tính năng chèn ảnh vào Excel). Micro (tuỳ chọn, để ghi giọng nói khi quay).
 
@@ -97,7 +97,7 @@ First release.
 10. Vietnamese and English, no ads, no data collection
 
 **Search terms** (max 7):
-screenshot, screen recorder, screen capture, OCR, excel, evidence, annotate
+screenshot, screen recorder, screen capture, OCR, evidence, annotate, video editor
 
 **System requirements**: Windows 10 version 2004 or later / Windows 11, x64. Microsoft Excel (optional, for inserting images into Excel). A microphone (optional, to record your voice).
 
