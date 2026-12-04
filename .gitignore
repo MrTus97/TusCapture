@@ -1,0 +1,8 @@
+# Du lieu ca nhan khi chay tu ma nguon / personal data when running from source
+/.env
+/workflows/
+/screenshots/
+/icons/
+crash.log
+# Ket qua build / build output (packaging/build.ps1)
+/build/

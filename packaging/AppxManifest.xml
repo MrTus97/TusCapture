@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Manifest của gói MSIX. build.ps1 thay các giá trị {{...}} bằng thông tin trong packaging\store.json
+  (lấy ở Partner Center > ứng dụng TusCapture > Product management > Product identity).
+-->
+<Package
+  xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+  xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+  xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+  IgnorableNamespaces="uap rescap">
+
+  <Identity Name="{{IdentityName}}" Publisher="{{Publisher}}" Version="{{Version}}" ProcessorArchitecture="x64" />
+
+  <Properties>
+    <DisplayName>TusCapture</DisplayName>
+    <PublisherDisplayName>{{PublisherDisplayName}}</PublisherDisplayName>
+    <Logo>Assets\StoreLogo.png</Logo>
+    <Description>Screen capture, annotation, screen recording and Excel evidence workflows.</Description>
+  </Properties>
+
+  <Dependencies>
+    <!-- Windows 10 2004 trở lên (SetWindowDisplayAffinity ẩn cửa sổ của app khỏi ảnh chụp cần bản này) -->
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.19041.0" MaxVersionTested="10.0.26100.0" />
+  </Dependencies>
+
+  <Resources>
+    <Resource Language="en-US" />
+    <Resource Language="vi-VN" />
+  </Resources>
+
+  <Applications>
+    <Application Id="TusCapture" Executable="TusCapture.exe" EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements
+        DisplayName="TusCapture"
+        Description="Screen capture, annotation, screen recording and Excel evidence workflows."
+        BackgroundColor="transparent"
+        Square150x150Logo="Assets\Square150x150Logo.png"
+        Square44x44Logo="Assets\Square44x44Logo.png">
+        <uap:DefaultTile
+          Wide310x150Logo="Assets\Wide310x150Logo.png"
+          Square71x71Logo="Assets\SmallTile.png"
+          Square310x310Logo="Assets\LargeTile.png"
+          ShortName="TusCapture" />
+      </uap:VisualElements>
+    </Application>
+  </Applications>
+
+  <Capabilities>
+    <!-- App desktop (WinForms): phím tắt toàn hệ thống, chụp màn hình, điều khiển Excel đang mở, chạy ffmpeg kèm theo -->
+    <rescap:Capability Name="runFullTrust" />
+    <!-- Ghi âm micro khi quay video (chỉ khi người dùng bật "Micro" ở hộp Quay màn hình). App cài từ gói phải khai báo
+         thì Windows mới cho dùng micro và hiện app trong Settings > Privacy > Microphone -->
+    <DeviceCapability Name="microphone" />
+  </Capabilities>
+</Package>

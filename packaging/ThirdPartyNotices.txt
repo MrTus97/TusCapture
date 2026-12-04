@@ -1,0 +1,35 @@
+TusCapture - Third-party software notices / Thông báo phần mềm bên thứ ba
+=========================================================================
+
+TusCapture includes the following third-party software.
+TusCapture có sử dụng phần mềm bên thứ ba sau.
+
+
+FFmpeg
+------
+Version / Phiên bản: {{FFMPEG_VERSION}}
+Location in this app / Vị trí trong app: ffmpeg\  (ffmpeg.exe and its DLLs)
+License / Giấy phép: GNU Lesser General Public License v3 (LGPL-3.0),
+  see ffmpeg\LICENSE-LGPL-3.0.txt and ffmpeg\LICENSE-GPL-3.0.txt
+Website: https://ffmpeg.org
+Source code / Mã nguồn:
+  FFmpeg source for this exact version: https://github.com/FFmpeg/FFmpeg/tree/{{FFMPEG_COMMIT}}
+  Build scripts used to produce this binary (BtbN FFmpeg-Builds, variant win64-lgpl-shared):
+  https://github.com/BtbN/FFmpeg-Builds
+
+FFmpeg is a trademark of Fabrice Bellard, originator of the FFmpeg project.
+
+TusCapture runs FFmpeg as a separate program (ffmpeg.exe) for screen recording,
+video editing and GIF export. FFmpeg was not modified. You can use your own FFmpeg
+build instead: in TusCapture open Settings > Screen capture > Screen recording and
+choose another ffmpeg.exe (the FFMPEG_EXE setting).
+
+TusCapture chạy FFmpeg như một chương trình riêng (ffmpeg.exe) để quay màn hình,
+sửa video và xuất GIF. FFmpeg không bị chỉnh sửa. Bạn có thể dùng bản FFmpeg khác:
+trong TusCapture mở Thiết lập > Chụp màn hình > Quay video và chọn ffmpeg.exe khác
+(thiết lập FFMPEG_EXE).
+
+The FFmpeg binary bundles additional open-source libraries (for example dav1d,
+libvpx, libaom, opus, lame, libwebp, zlib). Their licenses are compatible with the
+LGPL and are listed in the FFmpeg-Builds repository above. The configuration used
+for this build can be printed with:  ffmpeg -version
